@@ -24,3 +24,7 @@ Nesne Tabanlı Programlama (YMH219) dersi kapsamında geliştirilen, klavye olay
 1. Depoyu bilgisayarına klonla:
    ```bash
    git clone https://github.com/yalper02/YMH219-KeyLogger.git
+
+## Öğrenci Bilgileri
+* **Ad Soyad:** Yiğit Alper Ayhan
+* **Öğrenci Numarası:** 250542014
